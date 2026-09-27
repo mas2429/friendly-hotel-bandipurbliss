@@ -11,6 +11,6 @@ jobs:
       - name: FTP Deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
-          server: ${{ secrets.ftp.deepyoganepal.com }}
-          username: ${{ secrets.bandipurbliss@bandipurbliss.deepyoganepal.com }}
-          password: ${{ secrets.~Ws[D4.eJ21-!na7 }}
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
